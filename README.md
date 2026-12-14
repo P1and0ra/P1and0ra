@@ -29,6 +29,6 @@ I'm learning web and mobile development and turning my ideas into small, working
 - **[EVE_Companion](https://github.com/P1and0ra/EVE_Companion)**: EVE Online companion built on the public ESI API
 - **[expanse_tracker](https://github.com/P1and0ra/expanse_tracker)**: browser expense tracker with monthly summary
 
-### Now
+
 
 Getting comfortable with TypeScript, public APIs and testing, and planning to deploy my projects to Vercel and Render.
