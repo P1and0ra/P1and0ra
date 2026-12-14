@@ -17,10 +17,10 @@ I'm learning web and mobile development and turning my ideas into small, working
 
 ### Stack
 
-**Frontend** `React` `Vite` `TypeScript` `HTML` `CSS`<br>
-**Mobile** `React Native` `Expo`<br>
-**Backend** `Node.js` `Express` `MongoDB` `Mongoose` `REST API`<br>
-**Tools** `Git` `ESLint` `npm`
+**Frontend**  :: `React` `Vite` `TypeScript` `HTML` `CSS`<br>
+**Mobile**  :: `React Native` `Expo`<br>
+**Backend**  :: `Node.js` `Express` `MongoDB` `Mongoose` `REST API`<br>
+**Tools**  :: `Git` `ESLint` `npm`
 
 ### Projects
 
