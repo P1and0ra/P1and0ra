@@ -2,7 +2,7 @@
 
 <p align="center">
   Beginner developer from Poland 🇵🇱<br>
-  Learning by building, mostly with JavaScript.
+  Learning by building, mostly with JavaScript/TypeScript.
 </p>
 
 <p align="center">
